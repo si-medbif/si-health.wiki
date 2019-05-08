@@ -4,5 +4,6 @@
 0. SI-Health Introduction
 1. Data management plan & codes
 2. Data analysis questions and analysis plan
-3. Data Usage Agreement
+3. Data dictionary
+4. Data Usage Agreement
 
