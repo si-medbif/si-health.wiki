@@ -4,8 +4,8 @@ Welcome to the si-health wiki!
 
 #TOC
 
-SI-Health Introduction
-Data management plan & codes
-Data analysis questions and analysis plan
-Data dictionary
-Data Usage Agreement
+1. SI-Health Introduction
+2. Data management plan & codes
+3. Data analysis questions and analysis plan
+4. Data dictionary
+5. Data Usage Agreement
