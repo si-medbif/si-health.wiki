@@ -1,8 +1,8 @@
-Welcome to the si-health wiki!
+#Welcome to the si-health wiki!
 
-#SI-Health Data Management and Data analysis
+##SI-Health Data Management and Data analysis
 
-#TOC
+##TOC
 
 1. SI-Health Introduction
 2. Data management plan & codes
